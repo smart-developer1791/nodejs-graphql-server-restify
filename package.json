@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-graphql-server-restify",
+  "version": "1.0.0",
+  "description": "Minimal GraphQL server built on pure Node.js and Restify with an embedded GraphiQL UI",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node server.ts"
+  },
+  "keywords": ["nodejs", "graphql", "typescript", "graphiql", "restify"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "graphql": "^16.12.0",
+    "restify": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/restify": "^8.5.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
